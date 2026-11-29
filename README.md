@@ -2,7 +2,7 @@
 
 **Software Developer · Indonesia**
 
-I build cross-platform mobile and desktop apps with Flutter, modern web apps with Astro and TypeScript, and explore on-device AI with local LLMs.
+I build cross-platform mobile and desktop apps with Flutter, modern web apps with Astro and TypeScript, and explore practical AI implementations across real-world applications.
 
 [LinkedIn](https://www.linkedin.com/in/affanshahzada/) · [Email](mailto:affanshahzada@gmail.com)
 
