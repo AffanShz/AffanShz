@@ -36,5 +36,5 @@ I build cross-platform mobile and desktop apps with Flutter, modern web apps wit
 ### Contributions
 
 <p align="center">
-  <img alt="Isometric commit calendar" src="https://raw.githubusercontent.com/AffanShz/AffanShz/output/metrics.plugin.isocalendar.svg" />
+  <img width="100%" alt="Isometric commit calendar" src="https://raw.githubusercontent.com/AffanShz/AffanShz/output/metrics.plugin.isocalendar.svg" />
 </p>
